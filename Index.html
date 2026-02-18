@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Cronograma UNIVESP 2026</title>
+        <style>
+            body {
+                margin: 0;
+                font-family: "Segoe UI", sans-serif;
+                background: linear-gradient(135deg, #6ec1ff, #b57bff, #ff8fd8);
+                color: #2d2d2d;
+            }
+
+            .container {
+                max-width: 1200px;
+                margin: 40px auto;
+                background: rgba(255, 255, 255, 0.9);
+                backdrop-filter: blur(10px);
+                padding: 30px;
+                border-radius: 20px;
+                box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+            }
+
+            h1 {
+                text-align: center;
+            }
+
+            .week {
+                margin-top: 35px;
+                padding: 20px;
+                border-radius: 15px;
+                background: rgba(255, 255, 255, 0.95);
+            }
+
+            .day {
+                margin: 12px 0;
+                padding: 12px;
+                border-left: 5px solid #b57bff;
+                background: #f9f9ff;
+                border-radius: 10px;
+            }
+
+            .primary {
+                font-weight: bold;
+            }
+            .secondary {
+                opacity: 0.75;
+                font-size: 0.9em;
+            }
+            .structure {
+                font-size: 0.85em;
+                margin-top: 6px;
+                opacity: 0.8;
+            }
+
+            .progress-container {
+                margin: 25px 0;
+            }
+
+            .progress-bar {
+                width: 100%;
+                height: 28px;
+                background: #e6e6f0;
+                border-radius: 30px;
+                overflow: hidden;
+            }
+
+            .progress-fill {
+                height: 100%;
+                width: 0%;
+                background: linear-gradient(90deg, #6ec1ff, #b57bff, #ff8fd8);
+                transition: width 0.4s ease;
+            }
+
+            .level {
+                margin-top: 8px;
+                font-weight: bold;
+            }
+
+            button {
+                margin-top: 8px;
+                padding: 6px 14px;
+                border-radius: 20px;
+                border: none;
+                cursor: pointer;
+                background: linear-gradient(90deg, #6ec1ff, #b57bff);
+                color: white;
+            }
+
+            button.completed {
+                background: linear-gradient(90deg, #b57bff, #ff8fd8);
+            }
+
+            .rest {
+                background: #fff0fa;
+                border-left: 5px solid #ff8fd8;
+                font-style: italic;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Plano Completo UNIVESP 2026</h1>
+            <p>
+                <strong>Período:</strong> 19/02 (quinta) até 18/04 | Domingo =
+                descanso estratégico
+            </p>
+
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="level" id="levelText">Nível: Iniciante</div>
+            </div>
+
+            <div class="week">
+                <h2>Estrutura Fixa Diária (2h30)</h2>
+                <div class="structure">
+                    🔹 60min Matéria Principal (30 teoria + 30 exercícios)<br />
+                    🔹 50min Segunda Matéria (20 revisão + 30 exercícios)<br />
+                    🔹 25min Revisão Ativa (flashcards, erros, fórmulas, mapa
+                    mental)<br />
+                    🔹 15min Leitura Estratégica (Português OU Inglês —
+                    diariamente)
+                </div>
+            </div>
+
+            <!-- SEMANA 1 (INICIANDO NA QUINTA) -->
+            <div class="week">
+                <h2>Semana 1 – Base Matemática (19/02 – 23/02)</h2>
+                <div class="day">
+                    Qui (19) – <span class="primary">Matemática:</span> Frações
+                    e porcentagem
+                    <span class="secondary">| Português: Interpretação</span
+                    ><button onclick="toggleDay(this)">Concluir Dia</button>
+                </div>
+                <div class="day">
+                    Sex (20) – <span class="primary">Matemática:</span> Razão e
+                    proporção <span class="secondary">| Inglês</span
+                    ><button onclick="toggleDay(this)">Concluir Dia</button>
+                </div>
+                <div class="day">
+                    Sáb (21) – <span class="primary">Matemática:</span> Equação
+                    1º grau <span class="secondary">| Português</span
+                    ><button onclick="toggleDay(this)">Concluir Dia</button>
+                </div>
+                <div class="day rest">Dom (22) – Descanso estratégico</div>
+            </div>
+
+            <!-- SEMANAS COMPLETAS -->
+            <div class="week">
+                <h2>Semana 2 – Equações e Funções</h2>
+                <div class="day">
+                    Seg – Equação 2º grau | Inglês<button
+                        onclick="toggleDay(this)"
+                    >
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Ter – Função 1º grau | Português<button
+                        onclick="toggleDay(this)"
+                    >
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Qua – Função 2º grau | Inglês<button
+                        onclick="toggleDay(this)"
+                    >
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Qui – Função exponencial | Português<button
+                        onclick="toggleDay(this)"
+                    >
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Sex – Problemas aplicados<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Sáb – Revisão + exercícios<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day rest">Dom – Descanso estratégico</div>
+            </div>
+
+            <div class="week">
+                <h2>Semana 3 – Física</h2>
+                <div class="day">
+                    Seg – Grandezas e unidades<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Ter – Cinemática<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Qua – Leis de Newton<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Qui – Trabalho e energia<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Sex – Eletricidade básica<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Sáb – Revisão<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day rest">Dom – Descanso estratégico</div>
+            </div>
+
+            <div class="week">
+                <h2>Semana 4 – Química + Logaritmos</h2>
+                <div class="day">
+                    Seg – Logaritmos<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Ter – Ligações químicas<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Qua – Funções orgânicas<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Qui – pH e soluções<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Sex – Estequiometria<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Sáb – Revisão<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day rest">Dom – Descanso estratégico</div>
+            </div>
+
+            <div class="week">
+                <h2>Semana 5 – Geometria + Biologia</h2>
+                <div class="day">
+                    Seg – Geometria plana<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Ter – Geometria espacial<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Qua – Probabilidade<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Qui – Genética<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Sex – Ecologia<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Sáb – Revisão<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day rest">Dom – Descanso estratégico</div>
+            </div>
+
+            <div class="week">
+                <h2>Semana 6 – Consolidação Final (até 18/04)</h2>
+                <div class="day">
+                    Seg – Simulado<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Ter – Correção<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Qua – Pontos fracos<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Qui – Simulado final<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Sex – Revisão leve<button onclick="toggleDay(this)">
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day">
+                    Sáb (18/04) – Revisão estratégica<button
+                        onclick="toggleDay(this)"
+                    >
+                        Concluir Dia
+                    </button>
+                </div>
+                <div class="day rest">Dom – Descanso</div>
+            </div>
+        </div>
+
+        <script>
+            let completedDays = 0;
+            const totalDays =
+                document.querySelectorAll(".day:not(.rest)").length;
+
+            function toggleDay(button) {
+                if (!button.classList.contains("completed")) {
+                    button.classList.add("completed");
+                    button.innerText = "Dia Concluído ✓";
+                    completedDays++;
+                } else {
+                    button.classList.remove("completed");
+                    button.innerText = "Concluir Dia";
+                    completedDays--;
+                }
+                updateProgress();
+            }
+
+            function updateProgress() {
+                const percent = (completedDays / totalDays) * 100;
+                document.getElementById("progressFill").style.width =
+                    percent + "%";
+
+                let level = "Iniciante";
+                if (percent >= 20) level = "Focado";
+                if (percent >= 40) level = "Consistente";
+                if (percent >= 60) level = "Avançado";
+                if (percent >= 80) level = "Elite";
+                if (percent === 100) level = "Pronto para Aprovação 🚀";
+
+                document.getElementById("levelText").innerText =
+                    "Nível: " + level + " (" + Math.round(percent) + "%)";
+            }
+        </script>
+    </body>
+</html>
